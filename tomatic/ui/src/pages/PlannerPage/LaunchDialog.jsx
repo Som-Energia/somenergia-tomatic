@@ -18,7 +18,8 @@ function nextMonday() {
 const searchDaysOptions = 'dl dm dx dj dv'.split(' ')
 
 export default function LaunchDialog({ open, onClose, updateExecutions }) {
-  const [nLines, setNLines] = React.useState(8)
+  // johnny: 2026-07-06, generi automaticament graella amb 4 linees
+  const [nLines, setNLines] = React.useState(4)
   const [description, setDescription] = React.useState('')
   const [searchDays, setSearchDays] = React.useState([])
   const [monday, setMonday] = React.useState(nextMonday())

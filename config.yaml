@@ -7,7 +7,7 @@ hangoutChannel: 'Ugz7g64jUEDxQOzCUoh4AaABAQ' # Equip atenció telefònica i bús
 minizincSolvers:
 - chuffed
 - coin-bc
-nTelefons: 8
+nTelefons: 5
 diesCerca:
 - dx
 - dj
@@ -21,14 +21,15 @@ diesVisualitzacio:
 - dj
 - dv
 hours:
-- 09:00
-- '10:15'
-- '11:30'
-- '12:45'
+- 09:30
+- '11:00'
+- '12:30'
 - '14:00'
+- '15:30'
+- '17:00'
 computeShifts: true
 maxOverload: 0
-adjustLines: true
+adjustLines: false
 clusterize: true
 discriminateLines: false
 pruneRedundant: false
@@ -43,7 +44,7 @@ costLimit: 200
 descartaNoPrometedores: true
 deixaEsmorzar: true
 maxNingusPerTurn: 10
-maxNingusPerTurnInEdition: 2
+maxNingusPerTurnInEdition: 3
 noVolenEsmorzar:
 - david
 - ningu

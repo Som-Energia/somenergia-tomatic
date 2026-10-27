@@ -10,7 +10,8 @@ def open(*args, **kwd):
 	import io
 	return io.open(encoding='utf8', *args, **kwd)
 
-nturns = 4
+# johnny: 2026-07-06, ara tenim 5 torns per defecte
+nturns = 5
 weekdays = 'dl dm dx dj dv'.split()
 
 def isodate(datestr):

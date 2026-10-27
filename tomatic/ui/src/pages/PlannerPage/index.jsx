@@ -61,8 +61,10 @@ function Penalties({ task }) {
 function TaskInfo({ task, updateExecutions }) {
   const isRunning = task.state === 'Running'
   const isStopped = task.state === 'Stopped'
-  const isComplete =
-    task.completedCells && task.completedCells === task.totalCells
+  // johnny: 2026-07-08, que es pugui publicar encara que no tingui els torns plens
+  // const isComplete =
+  //  task.completedCells && task.completedCells === task.totalCells
+  const isComplete = true
   const now = new Date()
   const startTime = task.startTime.toISOString()
   const timeSinceLastSolution = task.timeOfLastSolution

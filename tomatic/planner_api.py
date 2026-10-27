@@ -166,7 +166,7 @@ def list():
             </tr>
         """.format(
             nexmonday=nextMonday(),
-            nlines=8, #TODO: config.nTelefons,
+            nlines=4, #TODO: config.nTelefons, johnny: 2026-07-06, forçar 4 linies
         )
     ]+[
         executionDescription(execution.listInfo())

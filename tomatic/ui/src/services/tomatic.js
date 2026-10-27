@@ -518,7 +518,8 @@ Tomatic.weekdays = {
   dv: 'Divendres',
 }
 
-const defaultHours = ['09:00', '10:15', '11:30', '12:45', '14:00']
+// johnny: 2026-07-06, canviar els torns per el MVP
+const defaultHours = ['09:30', '11:00', '12:30', '14:00', '15:30', '17:00']
 
 Tomatic.weekday = function (short, alternative) {
   return Tomatic.weekdays[short] || alternative || '??'
